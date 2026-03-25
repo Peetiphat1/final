@@ -1,0 +1,29 @@
+{
+  "pets": [
+    {
+      "group": "cat2",
+      "gender": "female",
+      "age": 20,
+      "id": "y4h_oxB"
+    },
+    {
+      "group": "snake",
+      "gender": "male",
+      "age": 6,
+      "id": "LaMx-TK"
+    },
+    {
+      "id": "d92e",
+      "group": "awdawd",
+      "gender": "male",
+      "age": 1
+    },
+    {
+      "id": "4e84",
+      "group": "cat",
+      "gender": "male",
+      "age": 12
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
